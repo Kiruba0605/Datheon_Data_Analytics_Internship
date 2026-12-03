@@ -1,2 +1,1 @@
-## Power BI Dashboard
-- `Superstore_Dashboard.pbix`: interactive sales and profit dashboard
+Customer Churn Prediction using Machine Learning
